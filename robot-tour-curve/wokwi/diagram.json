@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "author": "Robot Tour Curve",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-arduino-uno",
+      "id": "uno",
+      "top": 0,
+      "left": 0,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-mpu6050",
+      "id": "imu",
+      "top": -100,
+      "left": 200,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn",
+      "top": 100,
+      "left": -100,
+      "attrs": { "color": "green" }
+    }
+  ],
+  "connections": [
+    [ "imu:VCC", "uno:5V", "red", [ "v0" ] ],
+    [ "imu:GND", "uno:GND.1", "black", [ "v0" ] ],
+    [ "imu:SDA", "uno:A4", "green", [ "v0" ] ],
+    [ "imu:SCL", "uno:A5", "blue", [ "v0" ] ],
+    [ "btn:1.l", "uno:8", "green", [ "v0" ] ],
+    [ "btn:2.l", "uno:GND.2", "black", [ "v0" ] ]
+  ],
+  "dependencies": {}
+}

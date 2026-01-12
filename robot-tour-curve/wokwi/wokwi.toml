@@ -1,0 +1,8 @@
+[wokwi]
+version = 1
+elf = ""
+firmware = ""
+
+[[net.forward]]
+from = "localhost:9012"
+to = "target:80"
